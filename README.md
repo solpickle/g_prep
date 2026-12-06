@@ -4,12 +4,15 @@ A 24-week, first-principles learning program for senior machine learning and AI 
 
 ## Start here
 
-- **Current lesson:** [GP-W01-D01 — Algorithmic Invariants and First-Principles Problem Solving](lessons/week_01/day_01.md)
+- **Latest published on `main`:** [GP-W01-D01 — Algorithmic Invariants and First-Principles Problem Solving](lessons/week_01/day_01.md)
+- **Next lesson in review:** [GP-W01-D02 — Gradients, Loss Functions and Optimization from First Principles](lessons/week_01/day_02.md)
 - **Week 01 overview:** [Fundamental reasoning](lessons/week_01/README.md)
 - **Full 24-week curriculum:** [CURRICULUM.md](CURRICULUM.md)
+- **Latest-lesson metadata:** [LATEST_LESSON.json](LATEST_LESSON.json)
 - **Lesson format:** [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md)
 - **Publication status:** [PROGRESS.md](PROGRESS.md)
 - **Revision materials:** [revision/README.md](revision/README.md)
+- **Publishing workflow:** [AUTOMATION.md](AUTOMATION.md)
 
 ## Learning approach
 
@@ -35,9 +38,9 @@ On a busy weekday, use the lesson's 15–20 minute minimum path and defer the re
 
 | Week | Theme | Lessons |
 |---|---|---|
-| 01 | Invariants, complexity, problem formulation | [Overview](lessons/week_01/README.md) · [Day 01](lessons/week_01/day_01.md) |
+| 01 | Invariants, complexity, optimization | [Overview](lessons/week_01/README.md) · [Day 01](lessons/week_01/day_01.md) · [Day 02](lessons/week_01/day_02.md) (pending review) |
 
-Only published lessons appear here. Future lesson files are added when prepared; the curriculum is a plan, not a claim that lessons are complete.
+The Day 02 file is on the Step 02 review branch; `main` remains at Day 01 until that pull request is merged. The curriculum is a plan, not a claim that all 144 lessons are complete.
 
 ## Topic navigation
 

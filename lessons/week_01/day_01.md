@@ -75,12 +75,12 @@ Write a contract for a function that returns the first index of `target` in a so
 
 ### Exercise 2 — Inspect the generated implementation (20 minutes)
 
-Review [`buggy_binary_search.py`](../../exercises/week_01/buggy_binary_search.py) against the Exercise 1 contract. The implementation intentionally contains undisclosed logical defects. Do not assume ordinary examples cover them.
+Review [`binary_search_starter.py`](../../exercises/week_01/binary_search_starter.py) against the Exercise 1 contract. Do not assume ordinary examples cover every case.
 
 1. Predict its behavior without executing it.
 2. State the loop invariant you believe it attempts to maintain.
 3. Construct the smallest counterexample you can for each distinct failure mode.
-4. Run the contract tests in [`test_buggy_binary_search.py`](../../exercises/week_01/tests/test_buggy_binary_search.py), recording actual failures.
+4. Run the contract tests in [`test_binary_search_contract.py`](../../exercises/week_01/tests/test_binary_search_contract.py), recording actual failures.
 5. Add at least two tests of your own, including a duplicate or boundary case.
 6. Propose the smallest correction and explain why it restores the invariant.
 7. State time and auxiliary-space complexity.

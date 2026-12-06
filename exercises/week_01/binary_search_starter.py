@@ -1,4 +1,4 @@
-"""Deliberately flawed starter for GP-W01-D01. Do not use as a reference."""
+"""Binary-search starter for GP-W01-D01."""
 
 
 def binary_search_first(values: list[int], target: int) -> int:

@@ -8,6 +8,17 @@
 - **Difficulty:** Introductory / Intermediate / Advanced
 - **Prerequisites:** [Prior concepts or none]
 
+## Time budget
+
+Give a realistic time breakdown that includes reading, worked examples, every mandatory exercise, revision, and wrap-up. The total must be no more than 45 minutes for a weekday or 90 minutes for Saturday.
+
+| Activity | Time |
+|---|---:|
+| [Reading and derivation] | [minutes] |
+| [Worked example and practice] | [minutes] |
+| [Revision and submission] | [minutes] |
+| **Total** | **[no more than the lesson limit]** |
+
 ## Learning objectives
 
 By the end, you should be able to:
@@ -17,7 +28,7 @@ By the end, you should be able to:
 
 ## Conceptual teaching
 
-Start with the problem, assumptions, and constraints. Define symbols before use. Build intuition, derive state/invariant/recurrence, explain why the method works, then give a worked example. Separate solved teaching examples from unsolved exercises. Include complexity and relevant engineering trade-offs.
+Start with the problem, assumptions, and constraints. Define symbols before use. Build intuition, derive the state, invariant, recurrence, or mathematical result, explain why it works, then give a worked example. Reintroduce any prerequisite needed for this lesson so it does not assume prior assignments were completed. Separate solved teaching examples from unsolved exercises. Include complexity and relevant engineering trade-offs.
 
 ## Practice exercises
 
@@ -42,6 +53,8 @@ Where relevant, ask the learner to:
 7. Defend trade-offs and remaining limitations.
 
 For deliberately buggy code, do not disclose bugs, solutions, or a revealing test name before the attempt. Keep solutions outside the lesson.
+
+Independently validate derivations, expected values, and test expectations before publication. Use neutral exercise filenames, test names, comments, and public validation summaries that do not reveal the hidden defect. Clearly distinguish designed exercise failures from unexpected repository failures.
 
 ## Revision
 

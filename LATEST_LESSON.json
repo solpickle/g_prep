@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "lesson_id": "GP-W01-D02",
+  "week": 1,
+  "day": 2,
+  "title": "Gradients, Loss Functions and Optimization from First Principles",
+  "path": "lessons/week_01/day_02.md",
+  "estimated_minutes": 45,
+  "difficulty": "Intermediate",
+  "tracks": [
+    "ML and mathematics",
+    "AI-native engineering"
+  ],
+  "publication_status": "pending_review",
+  "published_at": null,
+  "scheduled_run_id": null
+}

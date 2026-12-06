@@ -1,9 +1,6 @@
-"""Contract tests for the intentionally flawed Week 01 starter.
+"""Contract cases for the GP-W01-D01 binary-search starter."""
 
-Some tests are expected to fail until the learner repairs the implementation.
-"""
-
-from exercises.week_01.buggy_binary_search import binary_search_first
+from exercises.week_01.binary_search_starter import binary_search_first
 
 
 def test_empty_input() -> None:
