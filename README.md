@@ -4,8 +4,8 @@ A 24-week, first-principles learning program for senior machine learning and AI 
 
 ## Start here
 
-- **Latest published on `main`:** [GP-W01-D01 — Algorithmic Invariants and First-Principles Problem Solving](lessons/week_01/day_01.md)
-- **Next lesson in review:** [GP-W01-D02 — Gradients, Loss Functions and Optimization from First Principles](lessons/week_01/day_02.md)
+- **Latest published on `main`:** [GP-W01-D02 — Gradients, Loss Functions and Optimization from First Principles](lessons/week_01/day_02.md)
+- **Next unpublished lesson:** GP-W01-D03 (not authored yet)
 - **Week 01 overview:** [Fundamental reasoning](lessons/week_01/README.md)
 - **Full 24-week curriculum:** [CURRICULUM.md](CURRICULUM.md)
 - **Latest-lesson metadata:** [LATEST_LESSON.json](LATEST_LESSON.json)
@@ -38,9 +38,9 @@ On a busy weekday, use the lesson's 15–20 minute minimum path and defer the re
 
 | Week | Theme | Lessons |
 |---|---|---|
-| 01 | Invariants, complexity, optimization | [Overview](lessons/week_01/README.md) · [Day 01](lessons/week_01/day_01.md) · [Day 02](lessons/week_01/day_02.md) (pending review) |
+| 01 | Invariants, complexity, optimization | [Overview](lessons/week_01/README.md) · [Day 01](lessons/week_01/day_01.md) · [Day 02](lessons/week_01/day_02.md) |
 
-The Day 02 file is on the Step 02 review branch; `main` remains at Day 01 until that pull request is merged. The curriculum is a plan, not a claim that all 144 lessons are complete.
+GP-W01-D02 was merged to `main` in [PR #2](https://github.com/solpickle/g_prep/pull/2). GP-W01-D03 has not been authored. The curriculum is a plan, not a claim that all 144 lessons are complete.
 
 ## Topic navigation
 
