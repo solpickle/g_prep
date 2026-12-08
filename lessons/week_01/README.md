@@ -9,7 +9,8 @@ By the end of the week, the learner should be able to distinguish input assumpti
 ## Planned progression
 
 - Day 01: [Algorithmic Invariants and First-Principles Problem Solving](day_01.md)
-- Day 02: [Gradients, Loss Functions and Optimization from First Principles](day_02.md) — pending review; not yet published on `main`.
-- Days 03–06: Authored sequentially as the course progresses; see [the curriculum](../../CURRICULUM.md).
+- Day 02: [Gradients, Loss Functions and Optimization from First Principles](day_02.md)
+- Day 03: Next lesson; not yet authored.
+- Days 04–06: Authored sequentially as the course progresses; see [the curriculum](../../CURRICULUM.md).
 
 Weekdays target 45 minutes each. Use the lesson's busy-day path when needed. Saturday is reserved for a 90-minute weekly synthesis; Sunday is optional rest/revision.
