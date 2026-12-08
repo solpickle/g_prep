@@ -5,7 +5,7 @@ A 24-week, first-principles learning program for senior machine learning and AI 
 ## Start here
 
 - **Latest published on `main`:** [GP-W01-D02 — Gradients, Loss Functions and Optimization from First Principles](lessons/week_01/day_02.md)
-- **Next unpublished lesson:** GP-W01-D03 (not authored yet)
+- **Next lesson in review:** [GP-W01-D03 — Verify Masked Softmax from Contracts to Tests](lessons/week_01/day_03.md)
 - **Week 01 overview:** [Fundamental reasoning](lessons/week_01/README.md)
 - **Full 24-week curriculum:** [CURRICULUM.md](CURRICULUM.md)
 - **Latest-lesson metadata:** [LATEST_LESSON.json](LATEST_LESSON.json)
@@ -38,9 +38,9 @@ On a busy weekday, use the lesson's 15–20 minute minimum path and defer the re
 
 | Week | Theme | Lessons |
 |---|---|---|
-| 01 | Invariants, complexity, optimization | [Overview](lessons/week_01/README.md) · [Day 01](lessons/week_01/day_01.md) · [Day 02](lessons/week_01/day_02.md) |
+| 01 | Invariants, complexity, optimization | [Overview](lessons/week_01/README.md) · [Day 01](lessons/week_01/day_01.md) · [Day 02](lessons/week_01/day_02.md) · [Day 03](lessons/week_01/day_03.md) (pending review) |
 
-GP-W01-D02 was merged to `main` in [PR #2](https://github.com/solpickle/g_prep/pull/2). GP-W01-D03 has not been authored. The curriculum is a plan, not a claim that all 144 lessons are complete.
+GP-W01-D02 was merged to `main` in [PR #2](https://github.com/solpickle/g_prep/pull/2). GP-W01-D03 is on a review branch and is not published until its PR reaches `main`. The curriculum is a plan, not a claim that all 144 lessons are complete.
 
 ## Topic navigation
 
@@ -52,7 +52,7 @@ GP-W01-D02 was merged to `main` in [PR #2](https://github.com/solpickle/g_prep/p
 
 ## Run practice exercises
 
-The Week 01 flawed implementation is deliberately incorrect. Read the exercise prompt before inspecting the implementation; do not treat it as a reference solution. From the repository root, run:
+The Week 01 exercise starters include deliberately flawed implementations. Read each lesson's prompt before inspecting its implementation; do not treat a starter as a reference solution. From the repository root, run:
 
 ```bash
 python -m pytest exercises/week_01/tests
